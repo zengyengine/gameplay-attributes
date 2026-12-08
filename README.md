@@ -8,7 +8,7 @@ The package has no health, mana, or any other policy. A game defines its own att
 
 ## Install
 
-Source: <https://github.com/zengyengine/gameplay-attributes>, release `v0.1.0`, built for Zengy SDK 0.3.0.
+Source: <https://github.com/zengyengine/gameplay-attributes>, release `v0.1.0`. It is built against the Zengy SDK 0.3.0 archive pinned in `build.zig.zon` (commit `1d3eb33`).
 
 Add it to a managed Zengy project with the CLI. The CLI pins the release commit, records it in the project lock, and generates its composition:
 
@@ -58,7 +58,7 @@ change is made.
 `AttributeStore.tick(dt_s)` advances every timed effect and returns how many expired. Effects that expire in
 the same tick are removed together, so the evaluation after the tick already excludes all of them. Each
 expired effect produces its own `effect_removed` event with reason `expired`, in storage order, followed
-followed by an `attribute_changed` event when the effective value actually changed. Permanent effects (`duration_s = +inf`) never
+by an `attribute_changed` event when the effective value actually changed. Permanent effects (`duration_s = +inf`) never
 expire. A negative or non-finite `dt_s` is rejected.
 
 ## Commands, vetoes, and events
