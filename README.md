@@ -10,7 +10,16 @@ The package has no health, mana, or any other policy. A game defines its own att
 
 Source: <https://github.com/zengyengine/gameplay-attributes>, release `v0.1.0`, built for Zengy SDK 0.3.0.
 
-Registry installation (`zengy add gameplay-attributes`) is available once the official catalog includes this release.
+Add the release as a Zig dependency in your `build.zig.zon`:
+
+```zig
+.gameplay_attributes = .{
+    .url = "https://github.com/zengyengine/gameplay-attributes/archive/110d767e4cb29e5e0b0b2834c2f8d6203c68d788.tar.gz",
+    .hash = "gameplay_attributes-0.1.0-fTSYpHc8AQDs4wLlv4dUTuIIQycdDwT_DreTfc2bPvG0",
+},
+```
+
+This package is not in the official registry catalog, so `zengy add gameplay-attributes` does not find it by name.
 The package's `build.zig.zon` pins the SDK by URL and hash; do not change that pin in a consumer.
 
 ## Concepts
