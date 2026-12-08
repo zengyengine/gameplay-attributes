@@ -1,0 +1,7 @@
+name = "gameplay-attributes"
+version = "0.1.0"
+engine = "0.3.0"
+[integration]
+registration = "static"
+module = "gameplay_attributes"
+entry = "module"
