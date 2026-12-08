@@ -16,7 +16,7 @@ Add it to a managed Zengy project with the CLI. The CLI pins the release commit,
 zengy add zengyengine/gameplay-attributes@v0.1.0
 ```
 
-This package is not in the official registry catalog, so `zengy add gameplay-attributes` does not find it by name; use the `owner/repo@ref` form above.
+`zengy add gameplay-attributes` resolves to the newest release tag in this repository. Use the `owner/repo@ref` form above to pin a specific version.
 The package's `build.zig.zon` pins the SDK by URL and hash; do not change that pin in a consumer.
 
 ## Concepts
