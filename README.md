@@ -8,12 +8,12 @@ The package has no health, mana, or any other policy. A game defines its own att
 
 ## Install
 
-Source: <https://github.com/zengyengine/gameplay-attributes>, release `v0.1.0`. It is built against the Zengy SDK 0.3.0 archive pinned in `build.zig.zon` (commit `1d3eb33`).
+Source: <https://github.com/zengyengine/gameplay-attributes>, release `v0.1.1`. It is built against the Zengy SDK 0.3.0 archive pinned in `build.zig.zon` (tag `v0.3.0`, commit `d39aa95`).
 
 Add it to a managed Zengy project with the CLI. The CLI pins the release commit, records it in the project lock, and generates its composition:
 
 ```sh
-zengy add zengyengine/gameplay-attributes@v0.1.0
+zengy add zengyengine/gameplay-attributes@v0.1.1
 ```
 
 `zengy add gameplay-attributes` resolves to the newest release tag in this repository. Use the `owner/repo@ref` form above to pin a specific version.

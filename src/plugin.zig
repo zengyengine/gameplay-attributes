@@ -186,7 +186,7 @@ pub fn module() engine.Module {
     return .{
         .descriptor = .{
             .id = module_id,
-            .version = "0.1.0",
+            .version = "0.1.1",
             .provides_capabilities = &.{"gameplay.attributes/1"},
         },
         .build = buildModule,
